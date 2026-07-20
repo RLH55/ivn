@@ -2,4 +2,4 @@ run = "python app.py"
 entrypoint = "app.py"
 
 [modules]
-python3 = { version = "python311" }
+python3 = "python311"
