@@ -1,1 +1,32 @@
-#Your Json Formated Cookies Here
+[
+    {
+        "name": "XSRF-TOKEN",
+        "value": "eyJpdiI6ImRVejJXOHVNdTMyc0pUVkdkM3Q0OVE9PSIsInZhbHVlIjoieEwrTVVqKzFqMG1yTWtId2VzNkg4ZDBWS044Q1UvUzYrclBoTjFwSHdOYy9UcURzRDYzTXltV3ZnU3ZpZUtvKzVUOWgwdUZ2dlAyek5SV0dkeHNERWh2akZzTVZtQ0Q3bHp6ZDA1dHUvRlduVzJWM1hEcmk3b3N5N1RNN1NxejAiLCJtYWMiOiI3YmJhNTQ3NzRlYWIzYTYzOTVmMzhlZDkyMmQ5NGVmZjYwY2Q3NjAyNzBjZDZjNzY2NGVjMmJkZWIxZDg2MTkzIiwidGFnIjoiIn0%3D",
+        "domain": "www.ivasms.com",
+        "hostOnly": true,
+        "path": "/",
+        "secure": false,
+        "httpOnly": false,
+        "sameSite": "lax",
+        "session": false,
+        "firstPartyDomain": "",
+        "partitionKey": null,
+        "expirationDate": 1784549034.565,
+        "storeId": null
+    },
+    {
+        "name": "ivas_sms_session",
+        "value": "eyJpdiI6Ik9VME10MzVKbyt5NGt2OXdWN05lRUE9PSIsInZhbHVlIjoiZGpEQWVkTWY2RFhaTGJrS3BQWmo5bm45TlFQWWpLOFQzOU9qdHJSYXdKS1l3cW9RQ0xKbFplSDA0RzNpTXltQndZODFCcnUrdzhlSXEzUm9kMkFBREZ6cHZuNG5VYk1aZGI1OUxWaVhTQjBVUGlzbXZNUDYrdUFYdURXZndGcGIiLCJtYWMiOiI5MzkyNTk4ZTEyZWMyZmJmNmE5MjFlY2RmOTNkMTgyZjJhYjUwNDc1ZDE3ZDJiOTM0MGRhNjA3YzNiNzZjMDBjIiwidGFnIjoiIn0%3D",
+        "domain": "www.ivasms.com",
+        "hostOnly": true,
+        "path": "/",
+        "secure": false,
+        "httpOnly": true,
+        "sameSite": "lax",
+        "session": false,
+        "firstPartyDomain": "",
+        "partitionKey": null,
+        "expirationDate": 1784549034.565,
+        "storeId": null
+    }
+]

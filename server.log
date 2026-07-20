@@ -1,0 +1,18 @@
+nohup: ignoring input
+DEBUG:__main__:Attempting to login with cookies
+DEBUG:__main__:Loaded cookies from file
+DEBUG:__main__:Cookies loaded as dictionary
+ERROR:__main__:No valid cookies loaded
+ERROR:__main__:Failed to initialize client with cookies
+ * Serving Flask app 'app'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://169.254.0.21:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:10.89.253.1 - - [20/Jul/2026 09:58:31] "HEAD / HTTP/1.1" 200 -
+INFO:werkzeug:10.89.253.1 - - [20/Jul/2026 09:58:32] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:10.89.253.1 - - [20/Jul/2026 09:58:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:10.89.253.1 - - [20/Jul/2026 09:58:47] "GET /?locale=ar HTTP/1.1" 200 -
+INFO:werkzeug:10.89.253.1 - - [20/Jul/2026 09:58:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
